@@ -1,7 +1,7 @@
 {
-  "version": "22",
-  "notes": "- Otomatik güncelleme eklendi\n- Kira ve vergi hatırlatıcısı, Federal Baskın sayacı\n- Çiftlik sayaçları ve Windows bildirimleri",
+  "version": "23",
+  "notes": "- Arsa ve yerleşim tapularında kilit açma, satın alma ve cezaya sayılan fiyatlar ayrı ayrı gösteriliyor\n- Arsa ve yerleşim tutanakta %40 olarak işaretlendi\n- 'Cezayı nasıl büyütürsün' planı tapuları gerçek satın alma fiyatıyla hesaplıyor",
   "url": "https://raw.githubusercontent.com/suleymankarakoc06/lootbook/main/Lootbook.exe",
-  "sha256": "18653125143a3a06d2e1a7e372a87c104219f355a4335780af3f9a9420cc668e",
-  "size": 13384704
+  "sha256": "eabaf6b67d96ce1f370a7dbb670b830676b4dcd1145584f3101d1d7b16cc9d6b",
+  "size": 13386240
 }
