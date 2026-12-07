@@ -1,7 +1,7 @@
 {
-  "version": "23",
-  "notes": "- Arsa ve yerleşim tapularında kilit açma, satın alma ve cezaya sayılan fiyatlar ayrı ayrı gösteriliyor\n- Arsa ve yerleşim tutanakta %40 olarak işaretlendi\n- 'Cezayı nasıl büyütürsün' planı tapuları gerçek satın alma fiyatıyla hesaplıyor",
+  "version": "24",
+  "notes": "- Ceza hesabı menüde aşağı açılan ayrı bir kategori oldu\n- Menüdeki işaretler kaldırıldı, sadece başlıklar kaldı\n- Düzeltme: fan/pompa/lamba açık masaların hasat bildirimleri artık geliyor",
   "url": "https://raw.githubusercontent.com/suleymankarakoc06/lootbook/main/Lootbook.exe",
-  "sha256": "eabaf6b67d96ce1f370a7dbb670b830676b4dcd1145584f3101d1d7b16cc9d6b",
-  "size": 13386240
+  "sha256": "73f96a80076b6e5f8627a8bdd9162435eb3ebc2e4034fc2a64b7773532ea8402",
+  "size": 13388288
 }
