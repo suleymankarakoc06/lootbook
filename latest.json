@@ -1,7 +1,7 @@
 {
-  "version": "25",
-  "notes": "Ekran sayacı: çiftlik, vergi ve wipe sayaçları oyunun üstünde köşede görünür; konum ve şeffaflık ayarlanabilir.",
+  "version": "26",
+  "notes": "Ekran sayacı artık varsayılan olarak kapalı; açmadan önce uyarı gösteriliyor.",
   "url": "https://raw.githubusercontent.com/suleymankarakoc06/lootbook/main/Lootbook.exe",
-  "sha256": "1663bf479cf1e261b01f33d84d2c9944248216e60a5d9db16ee8a05ee8b405bf",
-  "size": 13430784
+  "sha256": "a80a3edc656bf9b3a8b0178edc783fc6fd720938fad5cf66d7eaad1e0d19a5da",
+  "size": 13431296
 }
