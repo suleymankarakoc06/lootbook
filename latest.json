@@ -1,7 +1,7 @@
 {
-  "version": "29",
-  "notes": "Tüm eşya ikonları artık exe'nin içinde; uygulama hiçbir siteden görsel çekmiyor.",
+  "version": "30",
+  "notes": "Yeni: Soygun rehberi menüsü. Soygun planı, Koleksiyon takipçisi, Lenny takas rehberi ve Silah karşılaştırma eklendi.",
   "url": "https://raw.githubusercontent.com/suleymankarakoc06/lootbook/main/Lootbook.exe",
-  "sha256": "3a694b87ca2a53253acc81f9203b0e08a1a748f6810c275ed286600df8d94bf5",
-  "size": 14545920
+  "sha256": "e5e94e2c7ee2c982ff4ea194510fed4c8ab0ca87bb116f5b31f930123cc364d1",
+  "size": 14796800
 }
