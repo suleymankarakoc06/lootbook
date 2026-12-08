@@ -1,7 +1,7 @@
 {
-  "version": "27",
-  "notes": "Ekran sayacı kaldırıldı. Sayaçlar Windows bildirimiyle çalışmaya devam ediyor.",
+  "version": "28",
+  "notes": "Yeni: Harita. Bir eşya seç, hangi binalarda çıktığını haritada gör; binalara tıklayıp içinde neler olduğunu incele.",
   "url": "https://raw.githubusercontent.com/suleymankarakoc06/lootbook/main/Lootbook.exe",
-  "sha256": "88a8115b5def641992f5056b52560ff18a4a605044c4f1e19ea6ada352e55cb0",
-  "size": 13388288
+  "sha256": "2f6c00645e7ce468904d199cb8d1f2e99c438c510131bd81559049eedb43f126",
+  "size": 13638656
 }
