@@ -1,7 +1,7 @@
 {
-  "version": "28",
-  "notes": "Yeni: Harita. Bir eşya seç, hangi binalarda çıktığını haritada gör; binalara tıklayıp içinde neler olduğunu incele.",
+  "version": "29",
+  "notes": "Tüm eşya ikonları artık exe'nin içinde; uygulama hiçbir siteden görsel çekmiyor.",
   "url": "https://raw.githubusercontent.com/suleymankarakoc06/lootbook/main/Lootbook.exe",
-  "sha256": "2f6c00645e7ce468904d199cb8d1f2e99c438c510131bd81559049eedb43f126",
-  "size": 13638656
+  "sha256": "3a694b87ca2a53253acc81f9203b0e08a1a748f6810c275ed286600df8d94bf5",
+  "size": 14545920
 }
