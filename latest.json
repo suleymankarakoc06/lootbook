@@ -1,7 +1,7 @@
 {
-  "version": "24",
-  "notes": "- Ceza hesabı menüde aşağı açılan ayrı bir kategori oldu\n- Menüdeki işaretler kaldırıldı, sadece başlıklar kaldı\n- Düzeltme: fan/pompa/lamba açık masaların hasat bildirimleri artık geliyor",
+  "version": "25",
+  "notes": "Ekran sayacı: çiftlik, vergi ve wipe sayaçları oyunun üstünde köşede görünür; konum ve şeffaflık ayarlanabilir.",
   "url": "https://raw.githubusercontent.com/suleymankarakoc06/lootbook/main/Lootbook.exe",
-  "sha256": "73f96a80076b6e5f8627a8bdd9162435eb3ebc2e4034fc2a64b7773532ea8402",
-  "size": 13388288
+  "sha256": "1663bf479cf1e261b01f33d84d2c9944248216e60a5d9db16ee8a05ee8b405bf",
+  "size": 13430784
 }
