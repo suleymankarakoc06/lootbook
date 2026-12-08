@@ -1,7 +1,7 @@
 {
-  "version": "26",
-  "notes": "Ekran sayacı artık varsayılan olarak kapalı; açmadan önce uyarı gösteriliyor.",
+  "version": "27",
+  "notes": "Ekran sayacı kaldırıldı. Sayaçlar Windows bildirimiyle çalışmaya devam ediyor.",
   "url": "https://raw.githubusercontent.com/suleymankarakoc06/lootbook/main/Lootbook.exe",
-  "sha256": "a80a3edc656bf9b3a8b0178edc783fc6fd720938fad5cf66d7eaad1e0d19a5da",
-  "size": 13431296
+  "sha256": "88a8115b5def641992f5056b52560ff18a4a605044c4f1e19ea6ada352e55cb0",
+  "size": 13388288
 }
