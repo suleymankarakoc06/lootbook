@@ -1,7 +1,7 @@
 {
-  "version": "31",
-  "notes": "Yeni: Haritada taktik çizim. Kalem, ok, polis arabası, araç ve takım işaretlerini sürükleyip bırak.",
+  "version": "32",
+  "notes": "Taktik haritaya yazı aracı, birden fazla kayıtlı plan ve planı resim olarak kaydetme eklendi.",
   "url": "https://raw.githubusercontent.com/suleymankarakoc06/lootbook/main/Lootbook.exe",
-  "sha256": "f49442f5ae62d3e44d03921a47290a5bcc63de2b000fa3f2bbac05787ec7b5ea",
-  "size": 14812160
+  "sha256": "578bb521ef87f7164956a3a1b1b3cd220ad502219fb0b46edda272e426ab148f",
+  "size": 14846976
 }
