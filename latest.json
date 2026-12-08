@@ -1,7 +1,7 @@
 {
-  "version": "30",
-  "notes": "Yeni: Soygun rehberi menüsü. Soygun planı, Koleksiyon takipçisi, Lenny takas rehberi ve Silah karşılaştırma eklendi.",
+  "version": "31",
+  "notes": "Yeni: Haritada taktik çizim. Kalem, ok, polis arabası, araç ve takım işaretlerini sürükleyip bırak.",
   "url": "https://raw.githubusercontent.com/suleymankarakoc06/lootbook/main/Lootbook.exe",
-  "sha256": "e5e94e2c7ee2c982ff4ea194510fed4c8ab0ca87bb116f5b31f930123cc364d1",
-  "size": 14796800
+  "sha256": "f49442f5ae62d3e44d03921a47290a5bcc63de2b000fa3f2bbac05787ec7b5ea",
+  "size": 14812160
 }
